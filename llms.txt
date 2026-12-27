@@ -1,0 +1,29 @@
+# universal-horror-reel-skill (v1.1.0)
+
+> Open-source, zero-API-cost Dual-Engine 3D Indian Horror Instagram Reels & YouTube Shorts skill: Fast Mode (Three.js + Headless Chrome) and Ultra Quality Mode (Blender EEVEE / Cycles), with multi-voice character DSP, Devanagari lip-sync, and 40+ procedural horror SFX.
+
+## Core Files
+- [SKILL.md](SKILL.md): Complete Dual-Engine agent workflow for Antigravity, Claude Code, Gemini, Cursor, and Codex.
+- [README.md](README.md): Dual-Engine comparison, prerequisites, and quick start.
+- [CHANGELOG.md](CHANGELOG.md): Release history (`v1.0.0` → `v1.1.0`).
+- [references/6-stage-pbr-guide.md](references/6-stage-pbr-guide.md): 6-stage 3D horror visual pipeline and anti-mugshot camera grammar.
+- [references/story-and-multi-voice.md](references/story-and-multi-voice.md): 1-Rule Indian horror story formula, Devanagari caption rules, and multi-voice DSP casting.
+
+## Fast Mode (Three.js)
+- [engine/index.html](engine/index.html): Three.js WebGL renderer with shadow caching, ACES post-shader, Devanagari phoneme lip-sync, and Mukta ExtraBold captions.
+- [engine/capture.mjs](engine/capture.mjs): Headless Chrome/Chromium parallel frame capturer piping directly to FFmpeg.
+- [engine/timeline.py](engine/timeline.py): Zero-API Hindi word aligner generating `data/timeline.json` and 30fps mouth envelope.
+- [engine/mix.py](engine/mix.py): 40+ procedural horror SFX & dread score synthesizer.
+- [scripts/render_reel.sh](scripts/render_reel.sh): One-command Three.js full render & Instagram MP4 mux.
+
+## Ultra Quality Mode (Blender EEVEE / Cycles)
+- [blender-engine/render_blender.py](blender-engine/render_blender.py): Headless Blender 4.x/5.x renderer supporting EEVEE (3-6 min) and Cycles (OpenImageDenoise + auto GPU).
+- [blender-engine/horror_scene_template.py](blender-engine/horror_scene_template.py): 6-stage PBR rural Indian bedroom template with volumetric world mist and camera dolly.
+- [blender-engine/README.md](blender-engine/README.md): Blender installation and EEVEE vs. Cycles guide.
+- [scripts/render_reel_blender.sh](scripts/render_reel_blender.sh): One-command Blender render + horror audio + MP4 mux.
+
+## Shared Multi-Voice Audio & Starter Template
+- [scripts/multi_voice_stitch.py](scripts/multi_voice_stitch.py): Multi-character voice DSP and RMS-normalized master WAV builder.
+- [templates/starter-episode/script.json](templates/starter-episode/script.json): Hindi Devanagari starter script.
+- [templates/starter-episode/people.js](templates/starter-episode/people.js): Characters and coherent `bridalRoom()` set.
+- [templates/starter-episode/shots.js](templates/starter-episode/shots.js): 10 cinematic wide, OTS, pan, tracking, outdoor rain, and two-shot twist scenes.
