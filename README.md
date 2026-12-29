@@ -71,6 +71,25 @@ universal-horror-reel-skill/
 
 ---
 
+## FAQ
+
+### Do I need paid video AI APIs (Runway, Kling, Sora, ElevenLabs)?
+No. Both Fast Mode (Three.js + Headless Chrome) and Ultra Mode (Blender EEVEE/Cycles) render locally at **$0 video AI cost**, with procedural horror SFX (`engine/mix.py`) and multi-voice DSP stitching (`scripts/multi_voice_stitch.py`).
+
+### Should I use Fast Mode (Three.js) or Ultra Mode (Blender)?
+Use **Fast Mode** for daily Reels or cloud/CPU-only environments (2–6 min). Use **Ultra Mode (Blender EEVEE)** on a local PC/Mac for cinema-grade PBR textures, reflections, and volumetric mist (3–6 min), or **Cycles** for flagship episodes.
+
+### Which AI coding tools work with this skill?
+Any agent supporting Markdown skill files (`SKILL.md` / `llms.txt`) — including **Antigravity, Claude Code, Gemini, Cursor, and OpenAI Codex**.
+
+---
+
 ## License
 
-MIT License — Created by **Ashu Kumar (ARNZO)**.
+MIT License — Created by **[Ashu Kumar](https://github.com/ashukumar-tech)** ([ARNZO™](https://arnzo.com)).
+
+Part of the ARNZO Open-Source Agent Skills Suite:
+[universal-video-skill](https://github.com/ashukumar-tech/universal-video-skill) •
+[universal-game-skill](https://github.com/ashukumar-tech/universal-game-skill) •
+[antigravity-unlimited-kit](https://github.com/ashukumar-tech/antigravity-unlimited-kit) •
+[universal-seo-skill](https://github.com/ashukumar-tech/universal-seo-skill)
