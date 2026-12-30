@@ -92,4 +92,5 @@ Part of the ARNZO Open-Source Agent Skills Suite:
 [universal-video-skill](https://github.com/ashukumar-tech/universal-video-skill) •
 [universal-game-skill](https://github.com/ashukumar-tech/universal-game-skill) •
 [antigravity-unlimited-kit](https://github.com/ashukumar-tech/antigravity-unlimited-kit) •
-[universal-seo-skill](https://github.com/ashukumar-tech/universal-seo-skill)
+[universal-seo-skill](https://github.com/ashukumar-tech/universal-seo-skill) •
+[premium-site-audit-skill](https://github.com/ashukumar-tech/premium-site-audit-skill)
